@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PelFWLacksFE>L'agent de sécurité incendie n'a pas d'outils</PelFWLacksFE>
-  <PelFWLacksFEDesc>L'agent de sécurité incendie n'a aucun "extincteur" équipé ou dans son inventaire</PelFWLacksFEDesc>
-  <PelFWLacksFB>L'agent de sécurité incendie manque d'outil</PelFWLacksFB>
-  <PelFWLacksFBDesc>L'agent de sécurité incendie n'a pas de batteur de feu équipé ou dans son inventaire</PelFWLacksFBDesc>
-  <PelFWIsPyro>L'agent de sécurité incendie est un pyromane</PelFWIsPyro>
-  <PelFWIsPyroDesc>Le colon ne remplira pas les fonctions d'agent de sécurité incendie</PelFWIsPyroDesc>
-  <PelFWIsBrawler>L'agent de sécurité incendie est un bagarreur exclu</PelFWIsBrawler>
-  <PelFWIsBrawlerDesc>Le colon n'effectuera pas les tâches d'agent de sécurité incendie avec un extincteur</PelFWIsBrawlerDesc>
-  <PelFWNeedSpot>Point de retour de l'agent de sécurité incendie manquant</PelFWNeedSpot>
-  <PelFWNeedSpotDesc>Besoin de placer un point de retour de l'agent de sécurité incendie (bâtiments divers)</PelFWNeedSpotDesc>
-  <PelFWSpotAlready>Point de retour de l'agent de sécurité incendie déjà défini, suppression de l'entrée précédente</PelFWSpotAlready>
+  <PelFWLacksFE>Garde-feu sans matériel</PelFWLacksFE>
+  <PelFWLacksFEDesc>Le garde-feu n'a pas d'extincteur en main ni dans son inventaire</PelFWLacksFEDesc>
+  <PelFWLacksFB>Garde-feu sans matériel</PelFWLacksFB>
+  <PelFWLacksFBDesc>Le garde-feu n'a pas de batte à feu en main ni dans son inventaire</PelFWLacksFBDesc>
+  <PelFWIsPyro>Un garde-feu est pyromane</PelFWIsPyro>
+  <PelFWIsPyroDesc>Ce colon n'effectuera pas le travail de garde-feu</PelFWIsPyroDesc>
+  <PelFWIsBrawler>Un garde-feu est un bagarreur exclu</PelFWIsBrawler>
+  <PelFWIsBrawlerDesc>Ce colon n'effectuera pas le travail de garde-feu avec un extincteur</PelFWIsBrawlerDesc>
+  <PelFWNeedSpot>Point de retour des extincteurs manquant</PelFWNeedSpot>
+  <PelFWNeedSpotDesc>Vous devez placer un point de retour des garde-feux (bâtiments divers)</PelFWNeedSpotDesc>
+  <PelFWSpotAlready>Un point de retour des garde-feux existe déjà : le précédent est retiré</PelFWSpotAlready>
 </LanguageData>
